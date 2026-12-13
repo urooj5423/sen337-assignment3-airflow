@@ -1,0 +1,6 @@
+airflow.db
+logs/
+__pycache__/
+.env
+output/
+venv/
