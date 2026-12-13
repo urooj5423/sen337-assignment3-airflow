@@ -1,0 +1,11 @@
+services:
+  airflow:
+    image: apache/airflow:2.10.5
+    command: standalone
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./output:/opt/airflow/output
+    environment:
+      - DAG_OUTPUT_DIR=/opt/airflow/output
